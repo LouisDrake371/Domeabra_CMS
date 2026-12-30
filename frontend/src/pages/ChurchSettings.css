@@ -1,0 +1,869 @@
+/* ======================================================
+   DOMEABRA CHURCH SETTINGS
+   ====================================================== */
+
+.church-settings-page {
+  --cs-primary: #1d4ed8;
+  --cs-primary-hover: #1e40af;
+  --cs-text: #172b42;
+  --cs-muted: #53657a;
+  --cs-border: #e2e8f0;
+  --cs-surface: #f8fafc;
+  --cs-white: #ffffff;
+  --cs-radius: 12px;
+  --cs-shadow: 0 2px 8px rgba(15, 23, 42, 0.045);
+
+  width: 100%;
+  max-width: 1200px;
+  min-width: 0;
+  margin: 0 auto;
+  padding: 4px 0 28px;
+  color: var(--cs-text);
+  font-family: inherit;
+  line-height: 1.5;
+}
+
+.church-settings-page,
+.church-settings-page *,
+.church-settings-page *::before,
+.church-settings-page *::after {
+  box-sizing: border-box;
+}
+
+.church-settings-page h1,
+.church-settings-page h2,
+.church-settings-page h3,
+.church-settings-page p,
+.church-settings-page dl,
+.church-settings-page dd {
+  margin: 0;
+}
+
+.church-settings-page button,
+.church-settings-page input,
+.church-settings-page textarea {
+  font: inherit;
+}
+
+.church-settings-page button svg,
+.church-settings-page .church-settings-info svg,
+.church-settings-page .church-settings-alert svg {
+  flex-shrink: 0;
+}
+
+.church-settings-page button:focus-visible,
+.church-settings-page input:focus-visible,
+.church-settings-page textarea:focus-visible {
+  outline: 3px solid #93c5fd;
+  outline-offset: 2px;
+}
+
+/* ======================================================
+   PAGE HEADER
+   ====================================================== */
+
+.church-settings-page .church-settings-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-bottom: 22px;
+}
+
+.church-settings-page .church-settings-heading {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  min-width: 0;
+}
+
+.church-settings-page .church-settings-heading > div:last-child {
+  min-width: 0;
+}
+
+.church-settings-page .church-settings-heading-icon {
+  display: grid;
+  place-items: center;
+  width: 52px;
+  height: 52px;
+  flex-shrink: 0;
+  background: #dbeafe;
+  color: var(--cs-primary);
+  border: 1px solid #bfdbfe;
+  border-radius: 12px;
+}
+
+.church-settings-page .church-settings-heading h1 {
+  color: var(--cs-text);
+  font-size: clamp(1.45rem, 2.2vw, 1.9rem);
+  font-weight: 750;
+  line-height: 1.25;
+  letter-spacing: -0.025em;
+  overflow-wrap: anywhere;
+}
+
+.church-settings-page .church-settings-heading p {
+  margin-top: 5px;
+  color: var(--cs-muted);
+  font-size: 0.9rem;
+}
+
+/* ======================================================
+   COMMON BUTTON STYLING
+   ====================================================== */
+
+.church-settings-page .church-settings-btn-primary,
+.church-settings-page .church-settings-btn-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 44px;
+  padding: 10px 16px;
+  border: 1px solid transparent;
+  border-radius: 9px;
+  font-size: 0.875rem;
+  font-weight: 650;
+  line-height: 1.35;
+  white-space: nowrap;
+  cursor: pointer;
+
+  transition:
+    background-color 160ms ease,
+    border-color 160ms ease,
+    color 160ms ease,
+    box-shadow 160ms ease;
+}
+
+/* PRIMARY BUTTON */
+
+.church-settings-page .church-settings-btn-primary {
+  background: var(--cs-primary);
+  color: #ffffff;
+  border-color: var(--cs-primary);
+}
+
+.church-settings-page .church-settings-btn-primary:hover:not(:disabled) {
+  background: var(--cs-primary-hover);
+  border-color: var(--cs-primary-hover);
+  box-shadow: 0 3px 10px rgba(29, 78, 216, 0.18);
+}
+
+/* SECONDARY BUTTON */
+
+.church-settings-page .church-settings-btn-secondary {
+  background: var(--cs-white);
+  color: #334155;
+  border-color: #cbd5e1;
+}
+
+.church-settings-page .church-settings-btn-secondary:hover:not(:disabled) {
+  background: #eff6ff;
+  border-color: #93c5fd;
+  color: var(--cs-primary-hover);
+}
+
+/* DISABLED BUTTONS */
+
+.church-settings-page .church-settings-btn-primary:disabled,
+.church-settings-page .church-settings-btn-secondary:disabled {
+  background: #e2e8f0;
+  border-color: #cbd5e1;
+  color: #64748b;
+  cursor: not-allowed;
+  box-shadow: none;
+  opacity: 1;
+}
+
+/* ======================================================
+   SETTINGS FORM
+   ====================================================== */
+
+.church-settings-page .church-settings-form {
+  display: grid;
+  gap: 18px;
+  min-width: 0;
+}
+
+/* ======================================================
+   SETTINGS CARDS
+   ====================================================== */
+
+.church-settings-page .church-settings-card {
+  min-width: 0;
+  padding: 22px;
+  border: 1px solid var(--cs-border);
+  border-radius: var(--cs-radius);
+  background: var(--cs-white);
+  box-shadow: var(--cs-shadow);
+}
+
+.church-settings-page .church-settings-card-heading {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding-bottom: 14px;
+  margin-bottom: 20px;
+  border-bottom: 1px solid var(--cs-border);
+}
+
+.church-settings-page .church-settings-card-heading > svg {
+  flex-shrink: 0;
+  color: var(--cs-primary);
+}
+
+.church-settings-page .church-settings-card-heading h2 {
+  color: var(--cs-text);
+  font-size: 1.05rem;
+  font-weight: 700;
+  line-height: 1.35;
+}
+
+/* ======================================================
+   RESPONSIVE FORM GRID
+   ====================================================== */
+
+.church-settings-page .church-settings-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: start;
+  gap: 18px 20px;
+  min-width: 0;
+}
+
+/* ======================================================
+   FORM FIELDS
+   ====================================================== */
+
+.church-settings-page .church-settings-field {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.church-settings-page .church-settings-field-full {
+  grid-column: 1 / -1;
+}
+
+.church-settings-page .church-settings-field label {
+  display: block;
+  color: #334155;
+  font-size: 0.875rem;
+  font-weight: 650;
+  line-height: 1.4;
+}
+
+/* REQUIRED FIELD INDICATOR */
+
+.church-settings-page .church-settings-required {
+  color: #b91c1c;
+  font-weight: 700;
+}
+
+/* ======================================================
+   FORM INPUTS AND TEXTAREAS
+   ====================================================== */
+
+.church-settings-page .church-settings-field input,
+.church-settings-page .church-settings-field textarea {
+  display: block;
+  width: 100%;
+  min-width: 0;
+  min-height: 44px;
+  padding: 10px 12px;
+  color: var(--cs-text);
+  background: var(--cs-white);
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  line-height: 1.5;
+
+  transition:
+    border-color 160ms ease,
+    background-color 160ms ease,
+    box-shadow 160ms ease;
+}
+
+.church-settings-page .church-settings-field textarea {
+  min-height: 100px;
+  resize: vertical;
+}
+
+/* INPUT PLACEHOLDERS */
+
+.church-settings-page .church-settings-field input::placeholder,
+.church-settings-page .church-settings-field textarea::placeholder {
+  color: #64748b;
+}
+
+/* INPUT HOVER STATE */
+
+.church-settings-page .church-settings-field input:hover:not(:disabled):not([readonly]),
+.church-settings-page .church-settings-field textarea:hover:not(:disabled) {
+  border-color: #94a3b8;
+}
+
+/* INPUT FOCUS STATE */
+
+.church-settings-page .church-settings-field input:focus,
+.church-settings-page .church-settings-field textarea:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
+}
+
+/* DISABLED INPUTS */
+
+.church-settings-page .church-settings-field input:disabled,
+.church-settings-page .church-settings-field textarea:disabled {
+  background: #f1f5f9;
+  color: #64748b;
+  cursor: not-allowed;
+}
+
+/* READ-ONLY INPUTS */
+
+.church-settings-page .church-settings-readonly,
+.church-settings-page .church-settings-field input[readonly] {
+  color: #475569;
+  background: #f1f5f9;
+  border-color: var(--cs-border);
+  font-weight: 600;
+  cursor: default;
+}
+
+/* ======================================================
+   FORM VALIDATION AND HELPER TEXT
+   ====================================================== */
+
+.church-settings-page .church-settings-help {
+  color: var(--cs-muted);
+  font-size: 0.78rem;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+
+/* FIELD ERROR MESSAGES */
+
+.church-settings-page .church-settings-field-error {
+  display: block;
+  color: #b91c1c;
+  font-size: 0.8rem;
+  font-weight: 550;
+  line-height: 1.45;
+  overflow-wrap: anywhere;
+}
+
+/* INVALID INPUT STYLING */
+
+.church-settings-page .church-settings-field input[aria-invalid="true"],
+.church-settings-page .church-settings-field textarea[aria-invalid="true"] {
+  border-color: #dc2626;
+  background: #fffafa;
+}
+
+.church-settings-page .church-settings-field input[aria-invalid="true"]:focus,
+.church-settings-page .church-settings-field textarea[aria-invalid="true"]:focus {
+  outline-color: #fca5a5;
+  box-shadow: 0 0 0 3px rgba(220, 38, 38, 0.1);
+}
+
+/* ======================================================
+   CHURCH LOGO PREVIEW
+   ====================================================== */
+
+.church-settings-page .church-settings-logo {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 18px;
+  min-width: 0;
+  padding: 16px;
+  background: var(--cs-surface);
+  border: 1px solid var(--cs-border);
+  border-radius: 10px;
+}
+
+/* LOGO IMAGE CONTAINER */
+
+.church-settings-page .church-settings-logo-box {
+  width: 116px;
+  height: 116px;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  overflow: hidden;
+  padding: 10px;
+  color: #64748b;
+  background: var(--cs-white);
+  border: 1px dashed #94a3b8;
+  border-radius: 10px;
+}
+
+/* LOGO IMAGE */
+
+.church-settings-page .church-settings-logo-box img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  min-width: 0;
+  object-fit: contain;
+  object-position: center;
+}
+
+/* LOGO INFORMATION */
+
+.church-settings-page .church-settings-logo-info {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  flex: 1 1 200px;
+  gap: 8px;
+  min-width: 0;
+}
+
+.church-settings-page .church-settings-logo-info strong {
+  color: var(--cs-text);
+  font-size: 0.9rem;
+  font-weight: 650;
+}
+
+.church-settings-page .church-settings-logo-info p {
+  color: var(--cs-muted);
+  font-size: 0.82rem;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+
+.church-settings-page .church-settings-logo-info p.church-settings-field-error {
+  color: #b91c1c;
+}
+
+.church-settings-page .church-settings-logo-info button {
+  margin-top: 3px;
+}
+
+/* ======================================================
+   REPORT TEXT BRANDING PREVIEW
+   ====================================================== */
+
+.church-settings-page .church-settings-report-preview {
+  display: grid;
+  justify-items: center;
+  gap: 8px;
+  min-width: 0;
+  margin-top: 22px;
+  padding: 20px 24px;
+  background: #f8fafc;
+  border: 1px solid var(--cs-border);
+  border-radius: 10px;
+  text-align: center;
+}
+
+/* PREVIEW HEADING */
+
+.church-settings-page .church-settings-report-preview h3 {
+  justify-self: start;
+  color: var(--cs-muted);
+  font-size: 0.8rem;
+  font-weight: 650;
+  margin-bottom: 6px;
+}
+
+/* PREVIEW CHURCH NAME */
+
+.church-settings-page .church-settings-report-name {
+  max-width: 100%;
+  color: var(--cs-text);
+  font-size: clamp(1.15rem, 2vw, 1.55rem);
+  font-weight: 750;
+  line-height: 1.35;
+  letter-spacing: -0.02em;
+  overflow-wrap: anywhere;
+}
+
+/* PREVIEW CONTENT */
+
+.church-settings-page .church-settings-report-preview p {
+  width: 100%;
+  color: var(--cs-muted);
+  font-size: 0.85rem;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.church-settings-page .church-settings-report-preview p strong {
+  display: inline-block;
+  margin-top: 9px;
+  color: #334155;
+  font-size: 0.95rem;
+  font-weight: 700;
+}
+
+/* PREVIEW DIVIDER */
+
+.church-settings-page .church-settings-preview-divider {
+  width: 100%;
+  height: 1px;
+  margin: 7px 0 3px;
+  background: #cbd5e1;
+}
+
+/* PREVIEW REPORT FOOTER */
+
+.church-settings-page .church-settings-report-preview small {
+  width: 100%;
+  color: var(--cs-muted);
+  font-size: 0.78rem;
+  line-height: 1.5;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+/* ======================================================
+   SYSTEM CONFIGURATION INFORMATION
+   ====================================================== */
+
+.church-settings-page .church-settings-info {
+  display: flex;
+  align-items: flex-start;
+  gap: 9px;
+  margin-top: 18px;
+  padding: 13px 14px;
+  color: #1e40af;
+  background: #eff6ff;
+  border: 1px solid #bfdbfe;
+  border-radius: 9px;
+  font-size: 0.84rem;
+  line-height: 1.5;
+}
+
+.church-settings-page .church-settings-info svg {
+  margin-top: 2px;
+}
+
+/* ======================================================
+   CONFIGURATION DETAILS
+   ====================================================== */
+
+.church-settings-page .church-settings-metadata {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.church-settings-page .church-settings-metadata > div {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  min-width: 0;
+  padding: 13px 14px;
+  background: var(--cs-surface);
+  border: 1px solid var(--cs-border);
+  border-radius: 9px;
+}
+
+/* METADATA LABELS */
+
+.church-settings-page .church-settings-metadata dt {
+  color: var(--cs-muted);
+  font-size: 0.78rem;
+  font-weight: 550;
+}
+
+/* METADATA VALUES */
+
+.church-settings-page .church-settings-metadata dd {
+  color: var(--cs-text);
+  font-size: 0.86rem;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  overflow-wrap: anywhere;
+}
+
+/* ======================================================
+   SAVE AND DISCARD ACTIONS
+   ====================================================== */
+
+.church-settings-page .church-settings-actions {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+  gap: 12px;
+  min-width: 0;
+  padding: 16px 18px;
+  background: var(--cs-white);
+  border: 1px solid var(--cs-border);
+  border-radius: var(--cs-radius);
+  box-shadow: var(--cs-shadow);
+}
+
+/* UNSAVED CHANGES STATUS */
+
+.church-settings-page .church-settings-change-status {
+  flex: 1 1 180px;
+  margin-right: auto;
+  color: var(--cs-muted);
+  font-size: 0.83rem;
+  overflow-wrap: anywhere;
+}
+
+.church-settings-page .church-settings-actions .church-settings-btn-primary {
+  min-width: 148px;
+}
+
+/* ======================================================
+   SUCCESS AND ERROR NOTIFICATIONS
+   ====================================================== */
+
+.church-settings-page .church-settings-alert {
+  display: flex;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 10px;
+  min-width: 0;
+  padding: 13px 15px;
+  border: 1px solid transparent;
+  border-radius: 9px;
+  font-size: 0.875rem;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+
+.church-settings-page .church-settings-alert > svg {
+  margin-top: 2px;
+}
+
+.church-settings-page .church-settings-alert > span {
+  flex: 1 1 180px;
+  min-width: 0;
+}
+
+.church-settings-page .church-settings-alert > button {
+  margin-left: auto;
+}
+
+/* ERROR NOTIFICATION */
+
+.church-settings-page .church-settings-error {
+  color: #991b1b;
+  background: #fef2f2;
+  border-color: #fecaca;
+}
+
+/* SUCCESS NOTIFICATION */
+
+.church-settings-page .church-settings-success {
+  color: #166534;
+  background: #f0fdf4;
+  border-color: #bbf7d0;
+}
+
+/* ======================================================
+   LOADING AND RESTRICTED ACCESS STATES
+   ====================================================== */
+
+.church-settings-page .church-settings-loading,
+.church-settings-page .church-settings-empty {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  min-height: 200px;
+  padding: 24px;
+  color: var(--cs-muted);
+  background: var(--cs-white);
+  border: 1px solid var(--cs-border);
+  border-radius: var(--cs-radius);
+  text-align: center;
+}
+
+/* LOADING STATE */
+
+.church-settings-page .church-settings-loading {
+  font-size: 0.9rem;
+}
+
+.church-settings-page .church-settings-loading svg {
+  flex-shrink: 0;
+  color: var(--cs-primary);
+}
+
+/* RESTRICTED ACCESS STATE */
+
+.church-settings-page .church-settings-empty {
+  min-height: 300px;
+  flex-direction: column;
+}
+
+.church-settings-page .church-settings-empty > svg {
+  color: #b91c1c;
+}
+
+.church-settings-page .church-settings-empty h2 {
+  color: var(--cs-text);
+  font-size: 1.2rem;
+  font-weight: 700;
+}
+
+.church-settings-page .church-settings-empty p {
+  max-width: 440px;
+  font-size: 0.875rem;
+  line-height: 1.6;
+}
+
+/* ======================================================
+   LOADING SPINNER ANIMATION
+   ====================================================== */
+
+.church-settings-page .church-settings-spinner {
+  animation: domeabra-church-settings-spin 850ms linear infinite;
+}
+
+@keyframes domeabra-church-settings-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* ======================================================
+   TABLET RESPONSIVENESS
+   ====================================================== */
+
+@media (max-width: 900px) {
+  .church-settings-page .church-settings-card {
+    padding: 18px;
+  }
+
+  .church-settings-page .church-settings-grid {
+    gap: 16px;
+  }
+
+  .church-settings-page .church-settings-metadata {
+    grid-template-columns:
+      repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* ======================================================
+   MOBILE RESPONSIVENESS
+   ====================================================== */
+
+@media (max-width: 640px) {
+  .church-settings-page {
+    padding: 0 0 18px;
+  }
+
+  .church-settings-page .church-settings-header {
+    align-items: flex-start;
+    gap: 12px;
+    margin-bottom: 16px;
+  }
+
+  .church-settings-page .church-settings-heading {
+    gap: 10px;
+  }
+
+  .church-settings-page .church-settings-heading-icon {
+    width: 44px;
+    height: 44px;
+  }
+
+  .church-settings-page .church-settings-heading-icon svg {
+    width: 23px;
+    height: 23px;
+  }
+
+  .church-settings-page .church-settings-heading p {
+    font-size: 0.82rem;
+  }
+
+  .church-settings-page .church-settings-card {
+    padding: 15px;
+  }
+
+  .church-settings-page .church-settings-card-heading {
+    margin-bottom: 16px;
+    padding-bottom: 12px;
+  }
+
+  .church-settings-page .church-settings-form {
+    gap: 14px;
+  }
+
+  .church-settings-page .church-settings-grid,
+  .church-settings-page .church-settings-metadata {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 15px;
+  }
+
+  .church-settings-page .church-settings-field input,
+  .church-settings-page .church-settings-field textarea {
+    font-size: 1rem;
+  }
+
+  .church-settings-page .church-settings-logo {
+    gap: 14px;
+    padding: 13px;
+  }
+
+  .church-settings-page .church-settings-logo-box {
+    width: 90px;
+    height: 90px;
+  }
+
+  .church-settings-page .church-settings-report-preview {
+    padding: 16px;
+  }
+
+  .church-settings-page .church-settings-actions {
+    padding: 14px;
+    gap: 10px;
+  }
+
+  .church-settings-page .church-settings-change-status {
+    flex-basis: 100%;
+  }
+
+  .church-settings-page .church-settings-actions .church-settings-btn-primary,
+  .church-settings-page .church-settings-actions .church-settings-btn-secondary {
+    flex: 1 1 130px;
+    min-width: 0;
+  }
+}
+
+/* ======================================================
+   EXTRA SMALL DEVICES
+   ====================================================== */
+
+@media (max-width: 360px) {
+  .church-settings-page .church-settings-heading {
+    align-items: flex-start;
+  }
+
+  .church-settings-page .church-settings-actions .church-settings-btn-primary,
+  .church-settings-page .church-settings-actions .church-settings-btn-secondary {
+    flex-basis: 100%;
+    width: 100%;
+  }
+
+  .church-settings-page .church-settings-logo-info {
+    flex-basis: 100%;
+  }
+}
+
+/* ======================================================
+   REDUCED MOTION AND ACCESSIBILITY
+   ====================================================== */
+
+@media (prefers-reduced-motion: reduce) {
+  .church-settings-page *,
+  .church-settings-page *::before,
+  .church-settings-page *::after {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+}

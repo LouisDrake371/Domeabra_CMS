@@ -1,0 +1,462 @@
+
+/* Pastoral Care Management */
+
+.pastoral-page {
+  width: 100%;
+  min-width: 0;
+  padding: 24px;
+  color: #1e293b;
+}
+
+.pastoral-page * {
+  box-sizing: border-box;
+}
+
+.pastoral-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 20px;
+  margin-bottom: 26px;
+}
+
+.pastoral-header h1 {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 0 0 8px;
+  font-size: 26px;
+  font-weight: 700;
+  color: #0f172a;
+}
+
+.pastoral-header h1 svg {
+  color: #2563eb;
+}
+
+.pastoral-header p {
+  margin: 0;
+  color: #64748b;
+  font-size: 14px;
+}
+
+.pastoral-header-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.pastoral-primary-btn,
+.pastoral-secondary-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 11px 16px;
+  border-radius: 9px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.pastoral-primary-btn {
+  background: #2563eb;
+  color: #fff;
+  border: 1px solid #2563eb;
+}
+
+.pastoral-primary-btn:hover {
+  background: #1d4ed8;
+}
+
+.pastoral-primary-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.pastoral-secondary-btn {
+  background: #fff;
+  color: #334155;
+  border: 1px solid #cbd5e1;
+}
+
+.pastoral-secondary-btn:hover {
+  background: #f1f5f9;
+}
+
+/* Notifications */
+
+.pastoral-alert {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 13px 16px;
+  margin-bottom: 20px;
+  border-radius: 9px;
+  font-size: 14px;
+}
+
+.pastoral-alert button {
+  display: flex;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  color: inherit;
+}
+
+.pastoral-error {
+  background: #fef2f2;
+  color: #991b1b;
+  border: 1px solid #fecaca;
+}
+
+.pastoral-success {
+  background: #f0fdf4;
+  color: #166534;
+  border: 1px solid #bbf7d0;
+}
+
+/* Statistics */
+
+.pastoral-stats {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 15px;
+  margin-bottom: 26px;
+}
+
+.pastoral-stat-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 11px;
+  padding: 20px;
+  background: #fff;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  box-shadow: 0 2px 6px rgba(15, 23, 42, 0.04);
+}
+
+.pastoral-stat-card svg {
+  color: #2563eb;
+}
+
+.pastoral-stat-card span {
+  color: #64748b;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.pastoral-stat-card strong {
+  color: #0f172a;
+  font-size: 28px;
+  font-weight: 700;
+}
+
+/* Records panel */
+
+.pastoral-panel {
+  min-width: 0;
+  background: #fff;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.pastoral-panel-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 20px;
+}
+
+.pastoral-panel-heading h2 {
+  margin: 0;
+  font-size: 19px;
+  color: #0f172a;
+}
+
+.pastoral-panel-heading span {
+  font-size: 13px;
+  color: #64748b;
+}
+
+.pastoral-filters {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  padding: 0 20px 20px;
+}
+
+.pastoral-search {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  flex: 1;
+  min-width: 220px;
+  padding: 0 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+}
+
+.pastoral-search svg {
+  color: #64748b;
+  flex-shrink: 0;
+}
+
+.pastoral-search input {
+  width: 100%;
+  min-width: 0;
+  padding: 11px 0;
+  background: transparent;
+  border: none;
+  outline: none;
+  color: #1e293b;
+}
+
+.pastoral-filters > select {
+  min-width: 150px;
+  padding: 11px 12px;
+  background: #fff;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  color: #334155;
+}
+
+.pastoral-table-wrap {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.pastoral-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  font-size: 13px;
+}
+
+.pastoral-table th {
+  padding: 14px 16px;
+  background: #f8fafc;
+  color: #475569;
+  font-weight: 600;
+  white-space: nowrap;
+  border-top: 1px solid #e2e8f0;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.pastoral-table td {
+  padding: 15px 16px;
+  border-bottom: 1px solid #f1f5f9;
+  vertical-align: middle;
+}
+
+.pastoral-table td strong {
+  display: block;
+  color: #0f172a;
+  margin-bottom: 5px;
+}
+
+.pastoral-table td small {
+  display: block;
+  color: #64748b;
+}
+
+.pastoral-description {
+  min-width: 200px;
+  max-width: 300px;
+  overflow-wrap: anywhere;
+}
+
+.pastoral-table td:has(> svg) {
+  white-space: nowrap;
+}
+
+.pastoral-table td > svg {
+  display: inline-block;
+  vertical-align: middle;
+  margin-right: 6px;
+  color: #64748b;
+}
+
+.pastoral-status {
+  padding: 8px 10px;
+  border: 1px solid #cbd5e1;
+  border-radius: 7px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.pastoral-status.open {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.pastoral-status.in_progress {
+  background: #dbeafe;
+  color: #1d4ed8;
+}
+
+.pastoral-status.completed {
+  background: #dcfce7;
+  color: #166534;
+}
+
+.pastoral-empty {
+  padding: 35px 20px;
+  text-align: center;
+  color: #64748b;
+}
+
+/* Modal */
+
+.pastoral-modal-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  background: rgba(15, 23, 42, 0.65);
+}
+
+.pastoral-modal {
+  width: 100%;
+  max-width: 520px;
+  max-height: 90vh;
+  overflow-y: auto;
+  background: #fff;
+  border-radius: 14px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.2);
+}
+
+.pastoral-modal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 22px 24px;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.pastoral-modal-header h2 {
+  margin: 0;
+  font-size: 20px;
+  color: #0f172a;
+}
+
+.pastoral-modal-header button {
+  display: flex;
+  padding: 5px;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  color: #64748b;
+}
+
+.pastoral-modal form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  padding: 24px;
+}
+
+.pastoral-modal form label {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-size: 13px;
+  font-weight: 600;
+  color: #334155;
+}
+
+.pastoral-modal form input,
+.pastoral-modal form select,
+.pastoral-modal form textarea {
+  width: 100%;
+  padding: 11px 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  font: inherit;
+  font-weight: 400;
+  color: #1e293b;
+  background: #fff;
+}
+
+.pastoral-modal form textarea {
+  resize: vertical;
+  min-height: 100px;
+}
+
+.pastoral-modal form input:focus,
+.pastoral-modal form select:focus,
+.pastoral-modal form textarea:focus {
+  outline: 2px solid #93c5fd;
+  border-color: #2563eb;
+}
+
+.pastoral-modal-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 8px;
+}
+
+/* Responsive layout */
+
+@media (max-width: 1200px) {
+  .pastoral-stats {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 768px) {
+  .pastoral-page {
+    padding: 16px;
+  }
+
+  .pastoral-header h1 {
+    font-size: 22px;
+  }
+
+  .pastoral-stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .pastoral-header-actions {
+    width: 100%;
+  }
+
+  .pastoral-filters {
+    flex-direction: column;
+  }
+
+  .pastoral-search,
+  .pastoral-filters > select {
+    width: 100%;
+  }
+}
+
+@media (max-width: 480px) {
+  .pastoral-stats {
+    grid-template-columns: 1fr;
+  }
+
+  .pastoral-header-actions button {
+    flex: 1;
+  }
+
+  .pastoral-modal-actions {
+    flex-direction: column;
+  }
+
+  .pastoral-modal-actions button {
+    width: 100%;
+  }
+}

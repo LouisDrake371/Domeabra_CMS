@@ -1,0 +1,878 @@
+
+/* ==========================================
+   DOMEABRA ACCOUNT SETTINGS
+========================================== */
+
+.settings-page {
+  --settings-primary: #2563eb;
+  --settings-primary-dark: #1d4ed8;
+  --settings-text: #0f172a;
+  --settings-muted: #64748b;
+  --settings-border: #e2e8f0;
+  --settings-success: #15803d;
+  --settings-danger: #b91c1c;
+
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  width: 100%;
+  max-width: 1100px;
+  min-width: 0;
+  margin: 0 auto;
+  padding: 4px 0 24px;
+  color: var(--settings-text);
+  font-family: inherit;
+}
+
+.settings-page,
+.settings-page *,
+.settings-page *::before,
+.settings-page *::after {
+  box-sizing: border-box;
+}
+
+/* ==========================================
+   PAGE HEADING
+========================================== */
+
+.settings-heading {
+  margin-bottom: 2px;
+}
+
+.settings-heading h1 {
+  margin: 0 0 8px;
+  color: var(--settings-text);
+  font-size: 28px;
+  font-weight: 700;
+  line-height: 1.3;
+  letter-spacing: -0.5px;
+}
+
+.settings-heading p {
+  margin: 0;
+  color: var(--settings-muted);
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+/* ==========================================
+   SETTINGS CARDS
+========================================== */
+
+.settings-card {
+  min-width: 0;
+  padding: 26px;
+  background: #ffffff;
+  border: 1px solid var(--settings-border);
+  border-radius: 16px;
+  box-shadow: 0 4px 12px rgba(15, 23, 42, 0.035);
+  animation: domeabra-settings-enter 0.3s ease-out;
+}
+
+.settings-card-header {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.settings-card-header > div:last-child {
+  min-width: 0;
+}
+
+.settings-card-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 48px;
+  height: 48px;
+  background: #eff6ff;
+  color: var(--settings-primary);
+  border-radius: 12px;
+}
+
+.settings-card-header h2 {
+  margin: 0 0 5px;
+  color: var(--settings-text);
+  font-size: 19px;
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+.settings-card-header p {
+  margin: 0;
+  color: var(--settings-muted);
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.settings-divider {
+  width: 100%;
+  height: 1px;
+  margin: 22px 0;
+  background: var(--settings-border);
+}
+
+/* ==========================================
+   ACCOUNT PROFILE SUMMARY
+========================================== */
+
+.settings-profile-summary {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 4px 0;
+}
+
+.settings-avatar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 84px;
+  height: 84px;
+  border-radius: 50%;
+  background: linear-gradient(
+    135deg,
+    #dbeafe,
+    #bfdbfe
+  );
+  border: 3px solid #eff6ff;
+  color: #1e40af;
+  font-size: 29px;
+  font-weight: 750;
+  letter-spacing: 1px;
+  user-select: none;
+}
+
+.settings-profile-identity {
+  flex: 1;
+  min-width: 0;
+}
+
+.settings-profile-identity h3 {
+  margin: 0 0 5px;
+  color: var(--settings-text);
+  font-size: 21px;
+  font-weight: 700;
+  line-height: 1.4;
+  overflow-wrap: anywhere;
+}
+
+.settings-profile-identity p {
+  margin: 0;
+  color: var(--settings-muted);
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+/* ==========================================
+   ACCOUNT STATUS AND ROLE BADGES
+========================================== */
+
+.settings-profile-badges {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.settings-status-badge,
+.settings-role-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 5px 11px;
+  border: 1px solid transparent;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: 650;
+  line-height: 1.5;
+}
+
+.settings-status-badge svg {
+  flex-shrink: 0;
+}
+
+.settings-status-badge.active {
+  background: #f0fdf4;
+  border-color: #bbf7d0;
+  color: #15803d;
+}
+
+.settings-status-badge.inactive {
+  background: #fef2f2;
+  border-color: #fecaca;
+  color: #b91c1c;
+}
+
+.settings-role-badge {
+  background: #f1f5f9;
+  border-color: #e2e8f0;
+  color: #475569;
+}
+
+.settings-role-badge.admin {
+  background: #eff6ff;
+  border-color: #bfdbfe;
+  color: #1e40af;
+}
+
+.settings-role-badge.pastor {
+  background: #f5f3ff;
+  border-color: #ddd6fe;
+  color: #6d28d9;
+}
+
+.settings-role-badge.accountant {
+  background: #ecfdf5;
+  border-color: #a7f3d0;
+  color: #047857;
+}
+
+.settings-role-badge.secretary {
+  background: #fff7ed;
+  border-color: #fed7aa;
+  color: #c2410c;
+}
+
+.settings-role-badge.worker {
+  background: #f1f5f9;
+  border-color: #cbd5e1;
+  color: #475569;
+}
+
+/* ==========================================
+   PROFILE INFORMATION GRID
+========================================== */
+
+.settings-profile-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.settings-profile-field {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  min-width: 0;
+  padding: 17px;
+  background: #f8fafc;
+  border: 1px solid var(--settings-border);
+  border-radius: 12px;
+  transition:
+    border-color 0.2s ease,
+    background-color 0.2s ease;
+}
+
+.settings-profile-field:hover {
+  background: #f1f5f9;
+  border-color: #cbd5e1;
+}
+
+.settings-field-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 38px;
+  height: 38px;
+  border: 1px solid var(--settings-border);
+  border-radius: 10px;
+  background: #ffffff;
+  color: var(--settings-muted);
+}
+
+.settings-field-content {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  min-width: 0;
+  gap: 5px;
+}
+
+.settings-field-content span {
+  color: var(--settings-muted);
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.settings-field-content strong {
+  color: var(--settings-text);
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+}
+
+/* ==========================================
+   INFORMATION NOTICES
+========================================== */
+
+.settings-notice {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 16px;
+  margin-top: 22px;
+  background: #eff6ff;
+  border: 1px solid #bfdbfe;
+  border-radius: 11px;
+  color: #1e40af;
+}
+
+.settings-notice > svg {
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.settings-notice > div {
+  flex: 1;
+  min-width: 0;
+}
+
+.settings-notice strong {
+  display: block;
+  margin-bottom: 5px;
+  color: inherit;
+  font-size: 13px;
+  font-weight: 700;
+  line-height: 1.5;
+}
+
+.settings-notice p {
+  margin: 0;
+  color: inherit;
+  font-size: 13px;
+  line-height: 1.7;
+  overflow-wrap: anywhere;
+}
+
+/* ==========================================
+   PASSWORD MANAGEMENT
+========================================== */
+
+.settings-password-section {
+  display: flex;
+  align-items: flex-start;
+  gap: 18px;
+  padding: 4px 0;
+}
+
+.settings-password-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 60px;
+  height: 60px;
+  background: #eff6ff;
+  color: var(--settings-primary);
+  border-radius: 15px;
+}
+
+.settings-password-content {
+  flex: 1;
+  min-width: 0;
+}
+
+.settings-password-content h3 {
+  margin: 0 0 8px;
+  color: var(--settings-text);
+  font-size: 17px;
+  font-weight: 650;
+  line-height: 1.4;
+}
+
+.settings-password-content p {
+  margin: 0;
+  max-width: 650px;
+  color: var(--settings-muted);
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+/* ==========================================
+   CHANGE PASSWORD BUTTON
+========================================== */
+
+.settings-page .settings-change-password {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-height: 46px;
+  padding: 12px 20px;
+  margin-top: 18px;
+  border: 1px solid transparent;
+  border-radius: 10px;
+  background: var(--settings-primary-dark);
+  color: #ffffff;
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 650;
+  line-height: 1.5;
+  cursor: pointer;
+  box-shadow: 0 4px 10px rgba(29, 78, 216, 0.15);
+  transition:
+    background-color 0.2s ease,
+    box-shadow 0.2s ease,
+    transform 0.2s ease;
+}
+
+.settings-page .settings-change-password svg {
+  flex-shrink: 0;
+  color: inherit;
+}
+
+.settings-page .settings-change-password:hover:not(:disabled) {
+  background: #1e40af;
+  box-shadow: 0 6px 14px rgba(29, 78, 216, 0.22);
+  transform: translateY(-1px);
+}
+
+.settings-page .settings-change-password:active:not(:disabled) {
+  transform: translateY(0);
+}
+
+.settings-page .settings-change-password:focus-visible {
+  outline: 3px solid #60a5fa;
+  outline-offset: 3px;
+}
+
+.settings-page .settings-change-password:disabled {
+  background: #64748b;
+  color: #ffffff;
+  box-shadow: none;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.settings-password-content .settings-unavailable {
+  margin-top: 10px;
+  color: var(--settings-danger);
+  font-size: 12px;
+}
+
+/* ==========================================
+   SECURITY RECORDS
+========================================== */
+
+.settings-security-records {
+  display: flex;
+  flex-direction: column;
+}
+
+.settings-security-record {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  padding: 17px 0;
+  border-bottom: 1px solid var(--settings-border);
+}
+
+.settings-security-record:first-child {
+  padding-top: 2px;
+}
+
+.settings-security-record:last-child {
+  padding-bottom: 2px;
+  border-bottom: none;
+}
+
+.settings-record-label {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  min-width: 0;
+  color: var(--settings-muted);
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.settings-record-label svg {
+  flex-shrink: 0;
+  color: #64748b;
+}
+
+.settings-security-record > strong {
+  min-width: 0;
+  color: var(--settings-text);
+  font-size: 13px;
+  font-weight: 600;
+  text-align: right;
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+}
+
+/* ==========================================
+   SECURITY RECOMMENDATIONS
+========================================== */
+
+.settings-security-tips {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.settings-tip {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 14px 16px;
+  background: #f8fafc;
+  border: 1px solid var(--settings-border);
+  border-radius: 10px;
+}
+
+.settings-tip svg {
+  flex-shrink: 0;
+  margin-top: 1px;
+  color: var(--settings-success);
+}
+
+.settings-tip span {
+  color: #475569;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+/* ==========================================
+   WARNING AND ERROR MESSAGES
+========================================== */
+
+.settings-warning,
+.settings-error {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 17px;
+  border-radius: 12px;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.settings-warning {
+  margin-bottom: 22px;
+  background: #fffbeb;
+  border: 1px solid #fde68a;
+  color: #92400e;
+}
+
+.settings-error {
+  background: #fef2f2;
+  border: 1px solid #fecaca;
+  color: #991b1b;
+}
+
+.settings-warning > svg,
+.settings-error > svg {
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.settings-warning > div,
+.settings-error > div {
+  flex: 1;
+  min-width: 0;
+}
+
+.settings-warning strong,
+.settings-error strong {
+  display: block;
+  margin-bottom: 5px;
+  color: inherit;
+  font-weight: 700;
+}
+
+.settings-warning p,
+.settings-error p {
+  margin: 0;
+  color: inherit;
+  overflow-wrap: anywhere;
+}
+
+/* ==========================================
+   SETTINGS FOOTER
+========================================== */
+
+.settings-footer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 8px 12px;
+  color: var(--settings-muted);
+  font-size: 12px;
+  line-height: 1.7;
+  text-align: center;
+}
+
+.settings-footer svg {
+  flex-shrink: 0;
+  color: var(--settings-success);
+}
+
+/* ==========================================
+   PAGE ENTRANCE ANIMATION
+========================================== */
+
+@keyframes domeabra-settings-enter {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ==========================================
+   TABLET RESPONSIVENESS
+========================================== */
+
+@media (max-width: 1024px) {
+  .settings-page {
+    gap: 20px;
+  }
+
+  .settings-card {
+    padding: 22px;
+  }
+
+  .settings-profile-grid {
+    gap: 12px;
+  }
+
+  .settings-profile-field {
+    padding: 14px;
+  }
+}
+
+@media (max-width: 768px) {
+  .settings-heading h1 {
+    font-size: 25px;
+  }
+
+  .settings-card {
+    padding: 20px;
+    border-radius: 14px;
+  }
+
+  .settings-profile-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .settings-profile-summary {
+    gap: 15px;
+  }
+
+  .settings-avatar {
+    width: 70px;
+    height: 70px;
+    font-size: 25px;
+  }
+
+  .settings-profile-identity h3 {
+    font-size: 19px;
+  }
+}
+
+/* ==========================================
+   MOBILE RESPONSIVENESS
+========================================== */
+
+@media (max-width: 480px) {
+  .settings-page {
+    gap: 16px;
+    padding-bottom: 16px;
+  }
+
+  .settings-heading h1 {
+    font-size: 22px;
+  }
+
+  .settings-heading p {
+    font-size: 13px;
+  }
+
+  .settings-card {
+    padding: 16px;
+    border-radius: 12px;
+  }
+
+  .settings-card-header {
+    align-items: flex-start;
+    gap: 11px;
+  }
+
+  .settings-card-icon {
+    width: 40px;
+    height: 40px;
+    border-radius: 10px;
+  }
+
+  .settings-card-icon svg {
+    width: 20px;
+    height: 20px;
+  }
+
+  .settings-card-header h2 {
+    font-size: 17px;
+  }
+
+  .settings-card-header p {
+    font-size: 12px;
+  }
+
+  .settings-divider {
+    margin: 18px 0;
+  }
+
+  .settings-profile-summary {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .settings-profile-identity {
+    width: 100%;
+  }
+
+  .settings-profile-badges {
+    justify-content: center;
+  }
+
+  .settings-profile-field {
+    padding: 12px;
+    gap: 10px;
+  }
+
+  .settings-field-content strong {
+    font-size: 13px;
+  }
+
+  .settings-password-section {
+    flex-direction: column;
+    gap: 13px;
+  }
+
+  .settings-password-icon {
+    width: 48px;
+    height: 48px;
+    border-radius: 12px;
+  }
+
+  .settings-password-content {
+    width: 100%;
+  }
+
+  .settings-password-content h3 {
+    font-size: 16px;
+  }
+
+  .settings-page .settings-change-password {
+    width: 100%;
+    min-height: 46px;
+    padding: 12px 14px;
+  }
+
+  .settings-security-record {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 7px;
+    padding: 14px 0;
+  }
+
+  .settings-security-record > strong {
+    padding-left: 29px;
+    text-align: left;
+  }
+
+  .settings-notice,
+  .settings-warning,
+  .settings-error {
+    padding: 12px;
+    gap: 9px;
+  }
+
+  .settings-notice p,
+  .settings-warning p,
+  .settings-error p {
+    font-size: 12px;
+  }
+
+  .settings-tip {
+    padding: 12px;
+    gap: 10px;
+  }
+
+  .settings-tip span {
+    font-size: 12px;
+  }
+
+  .settings-footer {
+    font-size: 11px;
+  }
+}
+
+/* ==========================================
+   SMALL MOBILE SCREENS
+========================================== */
+
+@media (max-width: 360px) {
+  .settings-card {
+    padding: 12px;
+  }
+
+  .settings-heading h1 {
+    font-size: 20px;
+  }
+
+  .settings-profile-field {
+    gap: 8px;
+    padding: 10px;
+  }
+
+  .settings-field-icon {
+    width: 32px;
+    height: 32px;
+  }
+
+  .settings-profile-identity h3 {
+    font-size: 17px;
+  }
+
+  .settings-status-badge,
+  .settings-role-badge {
+    font-size: 10px;
+    padding: 4px 8px;
+  }
+}
+
+/* ==========================================
+   ACCESSIBILITY
+========================================== */
+
+@media (prefers-reduced-motion: reduce) {
+  .settings-card {
+    animation: none;
+  }
+
+  .settings-page *,
+  .settings-page *::before,
+  .settings-page *::after {
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+
+  .settings-page .settings-change-password:hover:not(:disabled) {
+    transform: none;
+  }
+}

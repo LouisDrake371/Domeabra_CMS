@@ -1,0 +1,21 @@
+# Node.js dependencies
+node_modules/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Frontend build files
+dist/
+build/
+
+# Uploaded church logos
+/backend/uploads/church-logos/
+
+# Log files
+*.log
+
+# Operating system files
+Thumbs.db
+.DS_Store
