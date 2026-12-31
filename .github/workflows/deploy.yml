@@ -43,6 +43,8 @@ jobs:
       - name: Build frontend
         working-directory: frontend
         run: npm run build
+        env:
+          VITE_API_URL: https://domeabra-backend.onrender.com/api
 
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5
