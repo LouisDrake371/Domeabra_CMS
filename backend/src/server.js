@@ -48,9 +48,10 @@ const app = express();
 
 const PORT = process.env.PORT || 5000;
 
-const CLIENT_URL =
-  process.env.CLIENT_URL ||
-  "http://localhost:5173";
+const ALLOWED_ORIGINS = [
+  "http://localhost:5173",
+  process.env.CLIENT_URL || "https://louisdrake371.github.io",
+];
 
 // ======================================================
 // SECURITY MIDDLEWARE
@@ -66,7 +67,7 @@ app.use(helmet());
 
 app.use(
   cors({
-    origin: CLIENT_URL,
+    origin: ALLOWED_ORIGINS,
 
     credentials: true,
 
